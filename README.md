@@ -1,6 +1,6 @@
 # Focos de Incêndio no Brasil (Jan - Out 2022)
 
-[![Acessar Aplicação](https://img.shields.io/badge/Acessar-Projeto_Online-success?style=for-the-badge&logo=github)](https://SEU_USUARIO.github.io/NOME_DO_REPOSITORIO/)
+[![Acessar Aplicação](https://img.shields.io/badge/Acessar-Projeto_Online-success?style=for-the-badge&logo=github)](https://lucasrian030.github.io/Dataviz-Focos/)
 
 Este projeto apresenta uma visualização interativa de dados sobre os focos de incêndio e queimadas no Brasil durante os meses de janeiro a outubro de 2022. O objetivo central é mapear a distribuição espacial e temporal desses eventos, destacando os estados, regiões e biomas de maior risco.
 
