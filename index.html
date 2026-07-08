@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Focos de Incêndio</title>
+    <link rel="icon" type="image/x-icon" href="https://i.imgur.com/JnrQHNd.png">
+    
+    <style>
+      body{
+        background-color: #DCDCDC;
+        margin: 0;
+      }
+
+      div{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .cabecalho{
+        background-image: url("https://i.imgur.com/uCyY12K.jpg");
+        background-repeat: no-repeat;
+        height: 215px;
+        background-position: center;
+      }
+
+      .texto{
+        margin-left: 100px;
+        margin-right: 100px;
+        text-indent: 20px;
+        font-size: 18px;
+        text-align: justify;
+      }
+
+      h1{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        color: #FA8072;
+        font-size: 50px;
+      }
+
+      h2{
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        color: #B22222;
+        font-size: 25px;
+        margin-bottom: 0px;
+        margin-top: 50px;
+        padding-bottom: 0px;
+      }
+      
+      .titulo{
+        width: 400px;
+      }
+
+      .dica{
+        font-style: italic;
+        margin-top: 0px;
+        margin-bottom: 0px;
+        padding-top: 0px;
+        padding-bottom: 0px;
+      }
+
+    </style>
+  </head>
+
+    <div class = "cabecalho">
+      <h1>Focos de Incêndio no Brasil de Janeiro a Outubro de 2022</h1>
+    </div>
+
+    <div class = "texto">
+      <p>Um foco de incêndio (ou de calor) é uma localização registrada por sensores de satélites com temperatura acima de 47°C que pode representar incêndios ou queimadas. Assim que identificado, quanto antes se tomar medidas para contê-lo, melhores e mais eficientes serão. Caso contrário, ele poderá se expandir e se descontrolar. Esta visualização busa oferecer uma perspectiva a respeito dos dados disponibilizados pelo programa <a href = "https://queimadas.dgi.inpe.br/queimadas/portal"> Queimadas </a> desenvolvido pelo INPE. O objetivo central é apresentar distribuição dos focos de incêndio ao longo do país no ano de 2022, indicando estados, regiões e biomas de maior risco e as relações entre os dados geográficos dos locais de focos.
+      </p>
+    </div>
+
+  <div>
+    <h2> Número de Focos Registrados Por Dia </h2>
+  </div>
+  <div class = "dica" > <p> Passe o mouse para ver o valor </p> </div>
+  
+  <div class = "vis" id="observablehq-calendar-c9fb2d35"></div>
+
+  <div>
+    <h2> Número de Focos por 10000 km² </h2>
+  </div>
+  <div class = "dica" > <p> Passe o mouse para ver o valor. </p> </div>
+  
+  <div class = "vis" id="observablehq-colorMap-c9fb2d35"></div>
+
+  <div>
+    <h2> Contagem Explícita e Análise Mensal de Dados </h2>
+  </div>
+   <div class = "dica" > <p> Clique em uma barra ou em um ponto das linhas amarelas para filtrar. Para retirar o filtro, dê um clique duplo. Passe o mouse para ver os valores. </p> </div>
+  
+  <div class = "vis" id="observablehq-dashboard-c9fb2d35"></div>
+  
+  <div>
+    <h2> Análise com Detalhamento Diário </h2>
+  </div>  
+  <div class = "dica" > <p> Use o controle deslizante para mudar o mês e o scroll do mouse para dar zoom. Para retirar o zoom, dê um clique duplo. Passe o mouse para ver os valores.  </p> </div>
+  
+  <div class = "vis" id="observablehq-mes-c9fb2d35"></div>
+
+  <!-- Link para o notebook: https://observablehq.com/d/184c8c7a6b92182c -->
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@observablehq/inspector@5/dist/inspector.css">
+  <script type="module">
+  import {Runtime, Inspector} from "https://cdn.jsdelivr.net/npm/@observablehq/runtime@5/dist/runtime.js";
+  import define from "https://api.observablehq.com/d/184c8c7a6b92182c@1645.js?v=3";
+  new Runtime().module(define, name => {
+    if (name === "colorMap") return new Inspector(document.querySelector("#observablehq-colorMap-c9fb2d35"));
+    if (name === "calendar") return new Inspector(document.querySelector("#observablehq-calendar-c9fb2d35"));
+    if (name === "dashboard") return new Inspector(document.querySelector("#observablehq-dashboard-c9fb2d35"));
+    if (name === "mes") return new Inspector(document.querySelector("#observablehq-mes-c9fb2d35"));
+  });
+  </script>
+  
+  </body>
+</html>
+
